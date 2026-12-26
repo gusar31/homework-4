@@ -1,0 +1,17 @@
+{
+  "name": "homework-4",
+  "version": "1.0.0",
+  "description": "Консольный калькулятор заказов мастерской рекламной продукции",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
