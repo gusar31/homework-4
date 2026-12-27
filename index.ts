@@ -43,37 +43,39 @@ function printOrder(order: Order): void {
 
   const cost = calculateOrder(order);
 
-  console.log(`Товар: ${order.productName}`);
-  console.log(`Цена единицы: ${order.unitPrice} руб.`);
-  console.log(`Количество: ${order.quantity}`);
-  console.log(`Способ получения: ${order.deliveryMethod}`);
-  console.log(`Срочный заказ: ${order.isUrgent ? "да" : "нет"}`);
-  console.log(`Подытог: ${cost.subtotal} руб.`);
-  console.log(`Доставка: ${cost.deliveryCost} руб.`);
-  console.log(`Срочность: ${cost.urgencyCost} руб.`);
-  console.log(`Итого: ${cost.total} руб.`);
-  console.log("");
+  console.log(
+    `${order.productName}: подытог ${cost.subtotal} руб., ` +
+      `доставка ${cost.deliveryCost} руб., срочность ${cost.urgencyCost} руб., ` +
+      `итого ${cost.total} руб.`,
+  );
 }
 
 const orders: Order[] = [
   {
-    productName: "Визитки",
-    unitPrice: 5,
-    quantity: 100,
+    productName: "Набор стикеров",
+    unitPrice: 250,
+    quantity: 4,
     deliveryMethod: "pickup",
     isUrgent: false,
   },
   {
-    productName: "Баннер",
-    unitPrice: 1500,
+    productName: "Футболка",
+    unitPrice: 1200,
     quantity: 2,
     deliveryMethod: "courier",
     isUrgent: true,
   },
   {
-    productName: "Наклейки",
-    unitPrice: 12.5,
-    quantity: 40,
+    productName: "Значок",
+    unitPrice: 150,
+    quantity: 0,
+    deliveryMethod: "pickup",
+    isUrgent: false,
+  },
+  {
+    productName: "Плакат",
+    unitPrice: -100,
+    quantity: 1,
     deliveryMethod: "courier",
     isUrgent: false,
   },
